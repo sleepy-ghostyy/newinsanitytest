@@ -10,7 +10,7 @@ body {
     background: linear-gradient(#17003d, #060e5a);
     margin: 0 auto;
     font-family: 'yipes';
-    color: white;
+    color: ghostwhite;
     letter-spacing: 10%;
     font-optical-sizing: none;
 }
@@ -36,7 +36,8 @@ body {
 
 a:link {
     text-decoration: none;
-    color: #724be7;
+    /* color: #724be7; */
+    color: #9073e8;
 }
 
 a:link:hover {
@@ -46,7 +47,7 @@ a:link:hover {
 
 a:visited {
     text-decoration: underline;
-    color: #724be7;
+    color: #9073e8;
 }
 
 button, a, img, input, textarea, select {
@@ -74,24 +75,51 @@ p {
 }
 
 .nav {
-    background-color: rgba(8, 0, 40, 0.495);
+    background-color: #0800287e;
     backdrop-filter: blur(5px);
     text-shadow: 1px 1px  1px black;
-    display: inline;
+    display: flex;
+    align-items: start;
+    overflow-x: auto;
+    white-space: nowrap;
+    gap: 20px;
+    overflow-y: hidden;
     position: fixed;
     top: 0;
     right: 0;
     width: 100%;
-    height: 8vh;
+    height: auto;
     z-index: 999;
-    justify-content: center;
-    align-content: center;
+    scrollbar-color: #a0ade97a transparent;
 }
 
-.nav > p {
+/* .innernav > p {
     margin-left: 3%;
     display: inline;
-    font-size: 1.3vw;
+    font-size: 120%;
+} */
+
+.innernav {
+    display: flex;
+    align-items: start;
+    max-width: 80%;
+    overflow-x: auto;
+    white-space: nowrap;
+    gap: 20px;
+    overflow-y: hidden;
+    padding: 1em;
+}
+
+.nav a {
+    height: 95%;
+    color: rgb(156, 98, 242);
+    margin-left: 3%;
+    font-size: 120%;
+    margin-left: 2em;
+}
+
+.nav a:hover, .nav a:visited {
+    color: rgb(156, 98, 242);
 }
 
 .moonandstar {
@@ -100,7 +128,7 @@ p {
     display: inline;
     position: fixed;
     z-index: 9999;
-    width: 50%;
+    width: 50vw;
     filter: drop-shadow(1px 1px 0 black) drop-shadow(-1px 1px 0 rgba(3, 29, 109, 0.482));
     animation: skew 6s linear infinite;
 }
@@ -112,7 +140,7 @@ p {
 }
 
 .container {
-    width: 1200px;
+    width: 1400px;
     margin: 0 auto;
     margin-top: 5em;
     background: transparent;
@@ -124,9 +152,10 @@ p {
     background-size: 100%;
     background-repeat: no-repeat;
     width: 100%;
-    height: 580px;
+    height: auto;
+    aspect-ratio: 1345 / 641;
     margin: 0 auto;
-    margin-bottom: -10px;
+    margin-bottom: -2px;
     align-content: center;
     justify-content: center;
     text-align: center;
@@ -167,7 +196,8 @@ p {
     background: url('./images/mirrorbot.png');
     background-size: 100%;
     width: 100%;
-    height: 32.5vw;
+    height: auto;
+    aspect-ratio: 1344 / 563;
     background-repeat: no-repeat;
     display: inline-block;
     margin: 0 auto;
@@ -205,12 +235,12 @@ p {
 
 .top {
     font-family: 'angelic-war';
-    font-size: 40px;
+    font-size: 3vw;
     text-align: center;
     bottom:-30px;
 }
 
-@media only screen and (max-width: 1200px) {
+@media only screen and (max-width: 1400px) {
 
     p {
         font-size: 15px;
@@ -218,13 +248,6 @@ p {
     
     .container {
         width: 100%;
-    }
-
-    .mirrortop {
-        width: 100%;
-        height: 99vh;
-        margin: 0 auto;
-        margin-bottom: -10px;
     }
 
     .hi {
@@ -235,8 +258,13 @@ p {
         font-size: 1.5vw;
     }
 
-    .mirror {
-        margin: 0 auto;
-        margin-bottom: -10px;
+    #ghosty img {
+        width: 13em;
+        right: 4em;
+    }
+
+    .top {
+        font-size: 5vh;
+        text-align: start;
     }
 }

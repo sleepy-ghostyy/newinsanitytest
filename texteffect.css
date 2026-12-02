@@ -28,7 +28,7 @@
 /* Colour tokens — override to re-skin the effect:
    --ink    main text colour (defaults to currentColor)
    --ink-2  primary accent   --ink-3  secondary accent */
-:root { --ink3: #724be7; --ink-5: #FF4FD8; --ink-6: #4FF8FF; }
+:root { --ink3: #ae92ff; --ink-5: #FF4FD8; --ink-6: #4FF8FF; }
 
 /* 36 Vapor-Trail — soft neon copies trail behind a drifting word */
 .fx-vapor:hover {
@@ -54,10 +54,7 @@
   color: var(--ink-6);
   animation: fx-vapor-b 4s ease-in-out infinite;
 }
-@keyframes fx-vapor-main {
-  0%, 100% { transform: translateX(-.5vw); }
-  50%      { transform: translateX(.5vw); }
-}
+
 @keyframes fx-vapor-a {
   0%, 100% { transform: translate(-.5vw, .5vh) scaleX(1.08); opacity: .22; }
   50%      { transform: translate(-1vw, -.5vh) scaleX(1.22); opacity: .58; }
