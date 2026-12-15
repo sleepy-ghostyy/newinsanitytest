@@ -5,6 +5,10 @@ html {
     scrollbar-width: thin;
 }
 
+* {
+    box-sizing: border-box;
+}
+
 body {
     background: #17003d;
     background: linear-gradient(#17003d, #060e5a);
@@ -13,6 +17,7 @@ body {
     color: ghostwhite;
     letter-spacing: 10%;
     font-optical-sizing: none;
+    margin: 0 auto;
 }
 
 @font-face {
@@ -55,8 +60,8 @@ button, a, img, input, textarea, select {
 }
 
 ::-webkit-scrollbar {
-    height: 8px;
-    width: 8px;
+    height: 5px;
+    width: 5px;
 }
 
 ::-webkit-scrollbar-thumb {
@@ -76,6 +81,7 @@ p {
 
 .nav {
     background-color: #0800287e;
+    -webkit-backdrop-filter: blur(5px);
     backdrop-filter: blur(5px);
     text-shadow: 1px 1px  1px black;
     display: flex;
@@ -93,16 +99,10 @@ p {
     scrollbar-color: #a0ade97a transparent;
 }
 
-/* .innernav > p {
-    margin-left: 3%;
-    display: inline;
-    font-size: 120%;
-} */
-
 .innernav {
     display: flex;
     align-items: start;
-    max-width: 80%;
+    max-width: 80vw;
     overflow-x: auto;
     white-space: nowrap;
     gap: 20px;
@@ -209,6 +209,208 @@ p {
     max-width: 76%;
 }
 
+.biggestidkever {
+    height: auto;
+    width: 100%;
+    display: flex;
+}
+
+.biggestidkever main {
+    margin: 0 1% 0 0;
+    width: 78%;
+    aspect-ratio: 8/5;
+    background-color: #0c0045;
+    display: flex;
+    flex-direction: column;
+    padding: .5em;
+
+    border-radius: 1em;
+    corner-shape: scoop;
+}
+
+.biggestidkever main div {
+    border-style: solid;
+    border-color: #a19cc6b5;
+    border-width: .1em;
+    padding: 1.5em;
+    height: 100%;
+    border-radius: 1em;
+    corner-shape: scoop;
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+
+.biggestidkever aside {
+    margin: 0 0 0 1%;
+    width: 19%;
+    aspect-ratio: 2/5;
+    display: flex;
+    flex-direction: column;
+}
+
+.biggestidkever aside img {
+    clip-path: circle(50%);
+}
+
+.text {
+    padding: .5em;
+    margin-top: .2em;
+
+    border-radius: 1em;
+    corner-shape: scoop;
+    background-color: #0c0045;
+    width: 100%;
+    height: 100%;
+}
+
+.text div {
+    border-style: solid;
+    border-color: #a19cc6b5;
+    padding-top: 2em;
+    padding-bottom: 2em;
+    height: 100%;
+    border-radius: 1em;
+    border-width: .1em;
+    corner-shape: scoop;
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+
+.text div p {
+    font-size: .9em;
+}
+
+.anotheridk {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    gap: 2%;
+    margin: 2em 0 0;
+}
+
+.devlog {
+    width: 30%;
+    min-width: 0;
+    height: 20em;
+    background-color: #0c0045;
+    border-radius: 1em;
+    corner-shape: scoop;
+    padding: .5em;
+    overflow: hidden;
+    display: flex;
+}
+
+.devlog div {
+    border: .1em solid #a19cc6b5;
+    width: 100%;
+    height: 100%;
+    border-radius: 1em;
+    corner-shape: scoop;
+    overflow-y: auto;
+}
+
+.anotheridk aside {
+    width: 70%;
+    min-width: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousel {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    margin: 0;
+    height: 20%;
+    overflow: hidden;
+    display: flex;
+}
+
+.group {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1em;
+    padding-right: 1em;
+    width: max-content;
+    flex-shrink: 0;
+    animation: scroll 17s linear infinite;
+}
+
+.group2 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1em;
+    padding-right: 1em;
+    width: max-content;
+    flex-shrink: 0;
+    overflow-x: auto;
+    max-width: 100%;
+    scrollbar-color: #d3d4e3b1 transparent;
+    margin-bottom: -5%;
+}
+
+.card, .card2, .card3 {
+    flex: 0 0 auto;
+    height: 4em;
+}
+
+.card {
+    /* purple */
+    filter:sepia(1) hue-rotate(189deg) brightness(.8) contrast(1.5) saturate(2);
+}
+
+.card2 {
+    /* bluer */
+    filter:sepia(1) hue-rotate(169deg) brightness(.8) contrast(1.5) saturate(2);
+}
+
+.card3 {
+    /* pinker */
+    filter:sepia(1) hue-rotate(209deg) brightness(.8) contrast(1.5) saturate(2);
+}
+
+.carousel:hover .group {
+    animation-play-state: paused;
+}
+
+/* .group img:hover, .group2 img:hover {
+    filter: none;
+} */
+
+@keyframes scroll {
+    0% {transform: translateX(0);}
+    100% {transform: translateX(-100%);}
+}
+
+.goto {
+    width: 100%;
+    height: 30%;
+    padding: 0;
+    background-color: #b9b0df;
+    background: linear-gradient(#b9b0df, #a49edb);
+    /* background-image: url(https://files.catbox.moe/4a5qdf.png);
+    background-position: bottom;
+    background-repeat: repeat-x; */
+    margin-top: 5%;
+    border-radius: 20px;
+    filter: drop-shadow(3px 5px 1px #121a38);
+}
+
+.goto div {
+    padding: .5em;
+    background-image: url(https://files.catbox.moe/4a5qdf.png);
+    background-position: bottom;
+    background-repeat: repeat-x;
+}
+
 #ghosty {
     display: none;
     position: fixed;
@@ -240,7 +442,7 @@ p {
     bottom:-30px;
 }
 
-@media only screen and (max-width: 1400px) {
+@media (max-width: 1400px) {
 
     p {
         font-size: 15px;
@@ -266,5 +468,83 @@ p {
     .top {
         font-size: 5vh;
         text-align: start;
+    }
+}
+
+
+@media only screen and (max-width: 660px) {
+
+    p {
+        font-size: 10px;
+    }
+
+    .hi {
+        font-size: 8vw;
+    }
+
+    .h1 {
+        font-size: 1.5vw;
+    }
+
+    .biggestidkever {
+        display: flex;
+        flex-direction: column-reverse;
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .biggestidkever main {
+        width: 100%;
+        height: 30em;
+        max-height: 100%;
+        display: flex;
+        flex-direction: column-reverse;
+        margin: 1% 0 0 0;
+        padding: .2em;
+    }
+
+    .biggestidkever main div, .text div {
+        padding: 1em;
+    }
+
+    .biggestidkever aside {
+        width: 100%;
+        height: 5em;
+        display: flex;
+        flex-direction: row;
+        align-items: stretch;
+        gap: .5em;
+        margin: 0 auto;
+    }
+
+    .biggestidkever aside img {
+        width: 20%;
+        aspect-ratio: 1/1;
+        object-fit: contain;
+        clip-path: circle(100px);
+    }
+
+    .text {
+        flex: 1;
+        min-width: none;
+        height: 100%;
+        margin: 0;
+        padding: .2em;
+    }
+
+    .text div {
+        width: 100%;
+        height: 100%;
+        overflow-y: auto;
+    }
+
+    .anotheridk aside {
+        width: 55%;
+    }
+
+    .devlog {
+        width: 45%;
     }
 }
