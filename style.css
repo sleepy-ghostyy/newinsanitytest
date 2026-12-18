@@ -406,6 +406,8 @@ p {
 
 .goto div {
     padding: .5em;
+    height: 100%;
+    width: 100%;
     background-image: url(https://files.catbox.moe/4a5qdf.png);
     background-position: bottom;
     background-repeat: repeat-x;
